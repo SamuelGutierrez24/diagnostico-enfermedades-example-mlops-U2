@@ -19,7 +19,7 @@ Construir una solución que, dada una entrada clínica (síntomas, signos, prueb
 
 ## **Suposiciones del sistema**
 
-1. La **aseguradora** provee acceso periódico a datos clínicos anonimizados de pacientes.
+1. El **hospital al que se le desarrolla la solución** provee acceso periódico a datos clínicos anonimizados de pacientes.
 2. Los datos pueden llegar en múltiples formatos: JSON por API, CSV/Parquet por lotes, HL7/FHIR desde sistemas hospitalarios, archivos de radiología y texto clínico.
 3. La solución se desplegará en **AWS** como entorno primario.
 4. Las predicciones deben hacerse desde un endpoint accesible para la red de hospitales—**tiempo real o batch**.
